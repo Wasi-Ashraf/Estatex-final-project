@@ -12,7 +12,7 @@
 
 - **Project Name:** EstateX — Real Estate & Rental Platform
 - **Student Developer:** Wasi Ashraf
-- **Academic Institution:** Government College of Technology (GCT) Bhakkar, Punjab, Pakistan
+- **Academic Institution:** Wasi-dev
 - **Department:** Computer Information Technology (CIT)
 - **Project Classification:** DAE CIT Final Year Capstone Project
 - **Academic Session:** 2026–2027
