@@ -19,7 +19,7 @@
 - **Development Baseline Date:** 18 November 2026
 - **Target Submission Date:** 8 March 2027
 - **Project Location:** `D:\estatex`
-- **Lead Methodology:** Spec-Driven Development (SDD) via GitHub Spec Kit & Google Antigravity
+- **Lead Methodology:** Spec-Driven Development (SDD) via GitHub Spec Kit & Google Antigravity.
 
 ---
 
