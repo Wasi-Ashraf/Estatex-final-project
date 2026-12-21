@@ -76,7 +76,7 @@ D:\estatex\
 - 📝 [Development Task Breakdown (WBS)](file:///D:/estatex/project-management/tasks/development-task-breakdown.md)
 - 🔍 [Quality Assurance & Consistency Report](file:///D:/estatex/docs/11-project-reports/quality-assurance-report.md)
 
----
+----
 
 ## 1. Project Overview & Scope
 
