@@ -21,7 +21,7 @@
 - **Project Location:** `D:\estatex`
 - **Lead Methodology:** Spec-Driven Development (SDD) via GitHub Spec Kit & Google Antigravity.
 
----
+----
 
 ## Current Project Status & Authorization Boundary
 
