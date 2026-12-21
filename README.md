@@ -28,7 +28,7 @@
 > [!IMPORTANT]
 > **CURRENT STAGE: SPECIFICATION, ARCHITECTURE & PLANNING COMPLETED.**  
 > **CODE IMPLEMENTATION AUTHORIZATION: HELD.**  
-> In accordance with the [Project Constitution](file:///D:/estatex/.specify/memory/constitution.md), all architectural designs, specifications, database schemas, API contracts, and task breakdowns are established. **No application coding, React component implementation, Express routing, or npm package installation is authorized until formal user sign-off.**
+> In accordance with the [Project Constitution](file:///D:/estatex/.specify/memory/constitution.md), all architectural designs, specifications, database schemas, API contracts, and task breakdowns are established. **No application coding, React component implementation, Express routing, or npm package installation is authorized until formal user sign-off.***
 
 ---
 
