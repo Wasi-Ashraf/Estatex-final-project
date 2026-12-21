@@ -41,7 +41,7 @@ D:\estatex\
 ├── .agents/                    # Google Antigravity skills and project rules
 ├── .specify/                   # GitHub Spec Kit framework, templates & Constitution
 ├── docs/                       # Complete system documentation package
-│   ├── INDEX.md                # Master Documentation Index
+│   ├── INDEX.md                  # Master Documentation Index
 │   ├── 01-project-overview/    # Project Charter & Proposal Alignment
 │   ├── 02-requirements/        # Functional & Non-Functional Requirements, RBAC
 │   ├── 03-planning/            # 16-Week Roadmap & SDD Methodology Guide
