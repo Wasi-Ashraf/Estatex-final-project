@@ -117,7 +117,7 @@ EstateX is a modern, verified real estate discovery and listing management platf
 | **SDD Framework** | GitHub Spec Kit | v1.4.3 | Spec-Driven Development framework |
 | **AI Partner** | Google Antigravity | v1.5+ | Agentic assistant, skills runner, SDD orchestrator |
 
----
+----
 
 ## 3. Spec-Driven Development (SDD) Workflow
 
