@@ -6,7 +6,7 @@
 [![Architecture](https://img.shields.io/badge/Architecture-3--Tier%20MERN-green.svg)](#technology-stack)
 [![Project Status](https://img.shields.io/badge/Status-Specification%20%26%20Architecture%20Phase-yellow.svg)](#current-project-status--authorization-boundary).
 
----
+----
 
 ## Academic Project Information
 
