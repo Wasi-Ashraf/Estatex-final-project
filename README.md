@@ -99,7 +99,7 @@ EstateX is a modern, verified real estate discovery and listing management platf
 - **Seller / Property Owner (`seller`):** Publish listings, manage availability (`Active`, `Sold`, `Rented`), review leads inbox.
 - **Administrator (`admin`):** Review and moderate listings, approve/reject submissions, govern user accounts, monitor KPIs.
 
----
+----
 
 ## 2. Technology Stack
 
