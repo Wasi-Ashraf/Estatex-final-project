@@ -12,7 +12,7 @@
 
 - **Project Name:** EstateX — Real Estate & Rental Platform
 - **Student Developer:** Wasi Ashraf
-- **Academic Institution:** Wasi-dev
+- **Academic Institution:** Government College of Technology, Bhakkar
 - **Department:** Computer Information Technology (CIT)
 - **Project Classification:** DAE CIT Final Year Capstone Project
 - **Academic Session:** 2026–2027
@@ -214,5 +214,5 @@ The previous development foundation and prototype assets are preserved intact in
 
 ---
 **Senior SDD Lead & CIT Final Year Student:** Wasi Ashraf  
-**Academic Institution:** Wasi-dev
+**Academic Institution:** Government College of Technology, Bhakkar
 **Repository Working Directory:** `D:\estatex`
