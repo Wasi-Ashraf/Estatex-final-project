@@ -8,7 +8,7 @@
 
 ----
 
-## Academic Project Information
+## Academic Project Information       
 
 - **Project Name:** EstateX — Real Estate & Rental Platform
 - **Student Developer:** Wasi Ashraf
