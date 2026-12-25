@@ -8,8 +8,7 @@
 
 ----
 
-## Academic Project Information      
-  
+## Academic Project Information   
 - **Project Name:** EstateX — Real Estate & Rental Platform       
 - **Student Developer:** Wasi Ashraf   
 - **Academic Institution:** Government College of Technology, Bhakkar      
