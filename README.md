@@ -32,7 +32,7 @@
 
 -----
 
-## Master Documentation Directory Navigation
+## Master Documentation Directory Navigation        
 
 All specifications and system designs are structured into specialized directories:
 
