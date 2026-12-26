@@ -64,16 +64,16 @@ D:\estatex\
 ```
 
 ### Primary Documentation Links
-- 📘 [Master Documentation Index](file:///D:/estatex/docs/INDEX.md)
-- 📜 [EstateX Project Constitution](file:///D:/estatex/.specify/memory/constitution.md)
-- 🛡️ [Antigravity Agent Rules](file:///D:/estatex/.agents/rules/project-rules.md)
-- 📋 [Functional Requirements Specification](file:///D:/estatex/docs/02-requirements/functional-requirements.md)
-- 🏛️ [High-Level System Architecture](file:///D:/estatex/docs/04-architecture/system-architecture.md)
-- 💾 [Database Schema Design & ERD](file:///D:/estatex/docs/06-database/database-schema-design.md)
-- 🔌 [RESTful API Specification](file:///D:/estatex/docs/07-api/api-specification.md)
-- 🔗 [Requirements Traceability Matrix (RTM)](file:///D:/estatex/project-management/traceability/requirements-traceability-matrix.md)
-- 📝 [Development Task Breakdown (WBS)](file:///D:/estatex/project-management/tasks/development-task-breakdown.md)
-- 🔍 [Quality Assurance & Consistency Report](file:///D:/estatex/docs/11-project-reports/quality-assurance-report.md)
+- 📘 [Master Documentation Index](docs/INDEX.md)
+- 📜 [EstateX Project Constitution](.specify/memory/constitution.md)
+- 🛡️ [Antigravity Agent Rules](.agents/rules/project-rules.md)
+- 📋 [Functional Requirements Specification](docs/02-requirements/functional-requirements.md)
+- 🏛️ [High-Level System Architecture](docs/04-architecture/system-architecture.md)
+- 💾 [Database Schema Design & ERD](docs/06-database/database-schema-design.md)
+- 🔌 [RESTful API Specification](docs/07-api/api-specification.md)
+- 🔗 [Requirements Traceability Matrix (RTM)](project-management/traceability/requirements-traceability-matrix.md)
+- 📝 [Development Task Breakdown (WBS)](project-management/tasks/development-task-breakdown.md)
+- 🔍 [Quality Assurance & Consistency Report](docs/11-project-reports/quality-assurance-report.md)
 
 ----
 
