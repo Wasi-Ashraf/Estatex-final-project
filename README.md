@@ -8,6 +8,21 @@
 
 ----
 
+## Table of Contents
+
+- [Academic Project Information](#academic-project-information)
+- [Current Project Status & Authorization Boundary](#current-project-status--authorization-boundary)
+- [Master Documentation Directory Navigation](#master-documentation-directory-navigation)
+- [1. Project Overview & Scope](#1-project-overview--scope)
+- [2. Technology Stack](#2-technology-stack)
+- [3. Spec-Driven Development (SDD) Workflow](#3-spec-driven-development-sdd-workflow)
+- [4. Master 16-Week Development Roadmap](#4-master-16-week-development-roadmap)
+- [5. Module Inventory](#5-module-inventory-all-13-modules-specified)
+- [6. Preserved Historical Assets](#6-preserved-historical-assets)
+- [7. Project Motto](#7-project-motto)
+
+----
+
 ## Academic Project Information   
 - **Project Name:** EstateX — Real Estate & Rental Platform
 - **Student Developer:** Wasi Ashraf   
