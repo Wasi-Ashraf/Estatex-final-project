@@ -107,6 +107,10 @@ EstateX is a modern, verified real estate discovery and listing management platf
 - **For Sale** (Buying and Selling)
 - **For Rent** (Rental leasing)
 
+### Pricing and Area Units
+- **Currency:** All property prices are listed in Pakistani Rupees (PKR).
+- **Area units:** Property area is recorded in Marla, Kanal, or square feet (sq ft), matching local Pakistani property conventions.
+
 ### Platform Roles & Personas
 - **Visitor (Public):** Browse properties, filter by city/price, view specs and galleries.
 - **Buyer / Renter (`user`):** Save favorite properties, submit inquiries, view contact history.
