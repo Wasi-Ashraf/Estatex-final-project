@@ -181,19 +181,19 @@ gantt
 
 | Module ID | Module Name | Primary Role | Specification Path |
 |---|---|---|---|
-| **MOD-01** | Visitor Module | Visitor | [`specs/modules/01-visitor/spec.md`](file:///D:/estatex/specs/modules/01-visitor/spec.md) |
-| **MOD-02** | Authentication Module | All Roles | [`specs/modules/02-auth/spec.md`](file:///D:/estatex/specs/modules/02-auth/spec.md) |
-| **MOD-03** | Buyer / User Module | Buyer | [`specs/modules/03-buyer-user/spec.md`](file:///D:/estatex/specs/modules/03-buyer-user/spec.md) |
-| **MOD-04** | Seller Module | Seller | [`specs/modules/04-seller/spec.md`](file:///D:/estatex/specs/modules/04-seller/spec.md) |
-| **MOD-05** | Admin Moderation Module | Admin | [`specs/modules/05-admin/spec.md`](file:///D:/estatex/specs/modules/05-admin/spec.md) |
-| **MOD-06** | Property Listing Module | Seller/Admin | [`specs/modules/06-property-listing/spec.md`](file:///D:/estatex/specs/modules/06-property-listing/spec.md) |
-| **MOD-07** | Property Search & Filter Module | All Roles | [`specs/modules/07-property-search-filter/spec.md`](file:///D:/estatex/specs/modules/07-property-search-filter/spec.md) |
-| **MOD-08** | Property Details Module | All Roles | [`specs/modules/08-property-details/spec.md`](file:///D:/estatex/specs/modules/08-property-details/spec.md) |
-| **MOD-09** | Favorites Module | Buyer/Seller | [`specs/modules/09-favorites/spec.md`](file:///D:/estatex/specs/modules/09-favorites/spec.md) |
-| **MOD-10** | Inquiry Module | Buyer/Seller | [`specs/modules/10-inquiry/spec.md`](file:///D:/estatex/specs/modules/10-inquiry/spec.md) |
-| **MOD-11** | Property Image Management | Seller/Admin | [`specs/modules/11-image-management/spec.md`](file:///D:/estatex/specs/modules/11-image-management/spec.md) |
-| **MOD-12** | Property Location Management | All Roles | [`specs/modules/12-location-management/spec.md`](file:///D:/estatex/specs/modules/12-location-management/spec.md) |
-| **MOD-13** | Role-Specific Dashboards | All Auth Roles | [`specs/modules/13-dashboards/spec.md`](file:///D:/estatex/specs/modules/13-dashboards/spec.md) |
+| **MOD-01** | Visitor Module | Visitor | [`specs/modules/01-visitor/spec.md`](specs/modules/01-visitor/spec.md) |
+| **MOD-02** | Authentication Module | All Roles | [`specs/modules/02-auth/spec.md`](specs/modules/02-auth/spec.md) |
+| **MOD-03** | Buyer / User Module | Buyer | [`specs/modules/03-buyer-user/spec.md`](specs/modules/03-buyer-user/spec.md) |
+| **MOD-04** | Seller Module | Seller | [`specs/modules/04-seller/spec.md`](specs/modules/04-seller/spec.md) |
+| **MOD-05** | Admin Moderation Module | Admin | [`specs/modules/05-admin/spec.md`](specs/modules/05-admin/spec.md) |
+| **MOD-06** | Property Listing Module | Seller/Admin | [`specs/modules/06-property-listing/spec.md`](specs/modules/06-property-listing/spec.md) |
+| **MOD-07** | Property Search & Filter Module | All Roles | [`specs/modules/07-property-search-filter/spec.md`](specs/modules/07-property-search-filter/spec.md) |
+| **MOD-08** | Property Details Module | All Roles | [`specs/modules/08-property-details/spec.md`](specs/modules/08-property-details/spec.md) |
+| **MOD-09** | Favorites Module | Buyer/Seller | [`specs/modules/09-favorites/spec.md`](specs/modules/09-favorites/spec.md) |
+| **MOD-10** | Inquiry Module | Buyer/Seller | [`specs/modules/10-inquiry/spec.md`](specs/modules/10-inquiry/spec.md) |
+| **MOD-11** | Property Image Management | Seller/Admin | [`specs/modules/11-image-management/spec.md`](specs/modules/11-image-management/spec.md) |
+| **MOD-12** | Property Location Management | All Roles | [`specs/modules/12-location-management/spec.md`](specs/modules/12-location-management/spec.md) |
+| **MOD-13** | Role-Specific Dashboards | All Auth Roles | [`specs/modules/13-dashboards/spec.md`](specs/modules/13-dashboards/spec.md) |
 
 ---
 
