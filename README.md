@@ -236,3 +236,9 @@ The previous development foundation and prototype assets are preserved intact in
 **Repository Working Directory:** `D:\estatex`
 
 Last updated: 25 December 2026.
+
+---
+
+## Maintenance Log
+
+- **26 December 2026:** README maintenance — repaired broken local `file:///` documentation and module-specification links to repository-relative paths, fixed the technology-stack badge anchor, added a table of contents, documented PKR pricing and Marla/Kanal/sq ft area units, and aligned role names in the module inventory. Documentation only; no application code changed.
