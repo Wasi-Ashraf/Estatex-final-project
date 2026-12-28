@@ -10,7 +10,7 @@
 ----
   
 ## Table of Contents        
-
+   
 - [Academic Project Information](#academic-project-information)
 - [Current Project Status & Authorization Boundary](#current-project-status--authorization-boundary)
 - [Master Documentation Directory Navigation](#master-documentation-directory-navigation)
