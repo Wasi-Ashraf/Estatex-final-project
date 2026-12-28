@@ -20,6 +20,7 @@
 - [5. Module Inventory](#5-module-inventory-all-13-modules-specified)
 - [6. Preserved Historical Assets](#6-preserved-historical-assets)
 - [7. Project Motto](#7-project-motto)
+- [Maintenance Log](#maintenance-log)
 
 ----
 
