@@ -9,7 +9,7 @@
          
 ----
   
-## Table of Contents        
+## Table of Contents          
    
 - [Academic Project Information](#academic-project-information)
 - [Current Project Status & Authorization Boundary](#current-project-status--authorization-boundary)
