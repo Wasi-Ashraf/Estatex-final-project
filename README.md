@@ -1,4 +1,4 @@
-# ESTATEX — Real Estate & Rental Platform
+# EstateX — Real Estate & Rental Platform
 
 [![Spec-Driven Development](https://img.shields.io/badge/Methodology-Spec--Driven%20Development-blue.svg)](https://github.com/github/spec-kit)
 [![Spec Kit](https://img.shields.io/badge/Framework-GitHub%20Spec%20Kit%20v1.4.3-purple.svg)](https://github.com/github/spec-kit)
